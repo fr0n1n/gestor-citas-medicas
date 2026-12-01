@@ -1,5 +1,8 @@
 # Médicos
 
+<!-- Badge del CI: verde/rojo según la última ejecución del workflow «Pruebas» (.github/workflows/pruebas.yml) -->
+[![Pruebas](https://github.com/fr0n1n/gestor-citas-medicas/actions/workflows/pruebas.yml/badge.svg)](https://github.com/fr0n1n/gestor-citas-medicas/actions/workflows/pruebas.yml)
+
 Aplicación local para organizar las citas, pruebas y trámites médicos de un
 familiar al que se acompaña.
 
